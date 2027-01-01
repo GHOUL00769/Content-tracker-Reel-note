@@ -1,0 +1,19 @@
+{
+  "name": "ReelNote — Offline Content Tracker",
+  "short_name": "ReelNote",
+  "description": "Lightweight offline-first tracker for Anime, Movies, Series, and YouTube videos built for low-end Android devices.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F141C",
+  "theme_color": "#0F141C",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ReelNote",
+  "description": "Ultra-lightweight offline-first tracker for Anime, Movies, Series, and YouTube videos",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
